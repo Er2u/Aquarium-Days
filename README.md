@@ -41,7 +41,7 @@
 
 ## English
 
-The **v0.5.2 pre-alpha** playtest fixes locked-fish protection on Relaxed and Standard difficulty, bubble value previews, and the bubble net tutorial prompt.
+The **v0.5.2 pre-alpha** playtest fixes locked-fish protection on Cozy and Standard difficulty, bubble value previews, and the bubble net tutorial prompt.
 
 **You can continue a v0.5.1 save on either platform. For earlier versions, start a new game in an empty slot.** Extract the full ZIP, then run `Aquarium Days.exe` on Windows or follow the bundled launcher instructions on Apple Silicon. The Mac build has not been tested on hardware and has no Developer ID signing or notarization.
 
