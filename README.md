@@ -11,7 +11,9 @@
 
 [本版更新与启动说明 / Release notes](https://github.com/Er2u/Aquarium-Days/releases/tag/v0.5.2-pre-alpha) · [历史版本 / All releases](https://github.com/Er2u/Aquarium-Days/releases) · [问题反馈 / Issues](https://github.com/Er2u/Aquarium-Days/issues)
 
-第一章 · 简体中文 · 标准难度 · 键盘鼠标 / Chapter 1 · Simplified Chinese · Standard difficulty · Keyboard and mouse
+第一章 · 简体中文 / English · 标准难度 · 键盘鼠标 / Chapter 1 · Simplified Chinese / English · Standard difficulty · Keyboard and mouse
+
+**English:** The Windows build starts in English unless your system language is Chinese. To switch: main menu → **设置 (Settings)** → **辅助 (Assist)** → **语言 (Language)**. See [English](#english) below.
 
 ## 本次更新
 
@@ -42,6 +44,8 @@
 ## English
 
 The **v0.5.2 pre-alpha** playtest fixes locked-fish protection on Cozy and Standard difficulty, bubble value previews, and the bubble net tutorial prompt.
+
+**Language:** The Windows build starts in English unless your Windows display language is Chinese (the Windows ZIP was updated on 2026-12-14 for this). To switch at any time, open the main menu and choose **设置 (Settings)** → **辅助 (Assist)**, the 4th tab on the left → **语言 (Language)** → **English** or **简体中文**. The Mac build starts in Chinese; switch the same way.
 
 **You can continue a v0.5.1 save on either platform. For earlier versions, start a new game in an empty slot.** Extract the full ZIP, then run `Aquarium Days.exe` on Windows or follow the bundled launcher instructions on Apple Silicon. The Mac build has not been tested on hardware and has no Developer ID signing or notarization.
 
